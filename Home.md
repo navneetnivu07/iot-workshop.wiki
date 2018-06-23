@@ -28,3 +28,6 @@ Intel IoT Labs: https://github.com/SSG-DRD-IOT
 Google IoT Core: https://cloud.google.com/iot-core/
 Google IoT Core + Arduino: https://github.com/GoogleCloudPlatform/google-cloud-iot-arduino
 
+Examples:
+https://github.com/alvarowolfx/asset-tracker-gcp-mongoose-os
+
