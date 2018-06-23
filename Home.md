@@ -22,6 +22,6 @@ Mongoose OS is a firmware development framework for connected microcontrollers.
 
 Mongoose OS is created for developers who work on firmware for commercial products and care about things like manageability, security, reliability. 80-90% of the commercial firmware is around infrastructure, which is the same for many products regardless of what they do. Mongoose OS provides such infrastructure.
 
-###More Resources for IoT from Tech Giants
+### More Resources for IoT from Tech Giants
 Intel IoT Labs: https://github.com/SSG-DRD-IOT
 
