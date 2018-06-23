@@ -25,4 +25,6 @@ Mongoose OS is created for developers who work on firmware for commercial produc
 
 ### More Resources for IoT from Tech Giants
 Intel IoT Labs: https://github.com/SSG-DRD-IOT
+Google IoT Core: https://cloud.google.com/iot-core/
+Google IoT Core + Arduino: https://github.com/GoogleCloudPlatform/google-cloud-iot-arduino
 
