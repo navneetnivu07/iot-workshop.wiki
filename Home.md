@@ -5,7 +5,9 @@
 ## Prepare:
 These softwares must be preinstalled on your PC/Mac/Linux Machine. 
 
-_(32bit & 64bit are available on the source page. Download the relavant software for your system.)_
+_(32bit & 64bit are available on the source page. Download the relevant software for your system.)_
+
+_(***These softwares will be provided in the pre-workshop session***)_
 
 ### 1) Mongoose OS 
 (Link: https://mongoose-os.com/software.html)
