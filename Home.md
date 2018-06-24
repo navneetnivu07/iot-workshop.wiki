@@ -4,12 +4,15 @@
 
 ## Prepare:
 These softwares should be downloaded on window 10 64bit Machine.
-1) Mongoose OS (Link: https://mongoose-os.com/software.html)
+1) Mongoose OS 
+(Link: https://mongoose-os.com/software.html)
 2) XAMPP for Windows (Includes php7 and MySQL DB) 
 (Link: https://www.apachefriends.org/xampp-files/7.2.6/xampp-win32-7.2.6-0-VC15-installer.exe)
+3) Drivers for Espressif Boards
+(Link: https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
 
 # HTTP:
-Developing RESt End Point using Python and Flask
+Developing REST End Point using Python and Flask
 http://flask.pocoo.org/
 
 # MQTT:
@@ -18,6 +21,7 @@ More about MQTT at http://mqtt.org/faq
 
 ### MQTT Using Arduino:
 https://github.com/SSG-DRD-IOT/lab-protocols-mqtt-arduino
+https://github.com/adafruit/Adafruit_MQTT_Library
 
 ### MQTT Using Mongoose OS:
 https://mongoose-os.com/docs/howtos/mqtt.md
