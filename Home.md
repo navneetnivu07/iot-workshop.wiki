@@ -43,6 +43,9 @@ Mongoose OS is created for developers who work on firmware for commercial produc
 * Google IoT Core: https://cloud.google.com/iot-core/
 * Google IoT Core + Arduino: https://github.com/GoogleCloudPlatform/google-cloud-iot-arduino
 
-### Real TIme Applications:
+### Real Time Applications:
 https://github.com/alvarowolfx/asset-tracker-gcp-mongoose-os
+
+### Join Slack Channel for Communication
+https://join.slack.com/t/criotteam/shared_invite/enQtMzM0OTE4NDI0NjU4LWYzNWNiYzY2ZGVlM2Q1NWM4N2YwMWQxMzcxYmYxMzdhMzY0MTUwNzY3NjdkMDNiM2NhZjUwOTY0MzY0ZWJkYmQ
 
